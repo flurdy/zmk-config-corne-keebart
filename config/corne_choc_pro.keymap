@@ -531,10 +531,10 @@
             //                    |      |      |     |               |     |      |     |
 
             bindings = <
-&to 0   &none  &kp LG(W)  &kp LS(LC(LEFT_BRACKET))           &kp LG(GRAVE)  &kp LG(LS(GRAVE))  &none  &none  &none   &kp LG(HOME)  &kp LG(UP)    &kp LG(END)    &kp LG(PG_UP)  &none
-&trans  &none  &kp LALT   &mt (LCTRL) LS(LC(RIGHT_BRACKET))  &kp LSHIFT     &none              &none  &none  &none   &kp LG(LEFT)  &kp LG(DOWN)  &kp LG(RIGHT)  &kp LG(PG_DN)  &none
-&trans  &none  &none      &none                              &none          &none                            &none   &none         &none         &none          &none          &none
-                          &to 0                              &trans         &trans                           &mo 15  &trans        &trans
+&to 0   &none  &kp LG(W)  &kp LG(F)       &kp LG(LS(V))         &kp LG(LS(T))          &none  &none  &none   &kp LG(HOME)  &kp LG(UP)    &kp LG(END)    &kp LG(PG_UP)  &none
+&trans  &none  &kp LALT   &kp LCTRL       &kp LSHIFT            &kp LG(LS(W))          &none  &none  &none   &kp LG(LEFT)  &kp LG(DOWN)  &kp LG(RIGHT)  &kp LG(PG_DN)  &none
+&trans  &none  &none      &kp LG(PERIOD)  &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)                &none   &none         &none         &none          &none          &none
+                          &to 0           &trans                &kp LG(TAB)                          &mo 15  &trans        &trans
             >;
         };
 
