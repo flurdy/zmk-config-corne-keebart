@@ -525,16 +525,16 @@
             // |      |     |       |     |       |       |         |      |       |       |        |       |   |
             //                      |     |       |       |         | SIZE |       |       |
             // -----------------------------------------------------------------------------------------
-            // |      |     |     |      |      |     |       |       |     |      |     |     |     |   |
-            // |      |     | ALT | SHFT | CTRL |     |       |       |     |      |     |     |     |   |
-            // |      |     |     |      |      |     |               |     |      |     |     |     |   |
-            //                    |      |      |     |               |     |      |     |
+            // |      |     |     | Full   | FlTog | Float |       |       |     |      |     |     |     |   |
+            // |      |     | ALT | CTRL   | SHIFT | Tabs  |       |       |     |      |     |     |     |   |
+            // |      |     |     | nostck | stack | Stack |               |     |      |     |     |     |   |
+            //                    |        |       | Over  |               |     |      |     |
 
             bindings = <
-&to 0   &none  &kp LG(W)  &kp LG(F)       &kp LG(LS(V))         &kp LG(LS(T))          &none  &none  &none   &kp LG(HOME)  &kp LG(UP)    &kp LG(END)    &kp LG(PG_UP)  &none
-&trans  &none  &kp LALT   &kp LCTRL       &kp LSHIFT            &kp LG(LS(W))          &none  &none  &none   &kp LG(LEFT)  &kp LG(DOWN)  &kp LG(RIGHT)  &kp LG(PG_DN)  &none
-&trans  &none  &none      &kp LG(PERIOD)  &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)                &none   &none         &none         &none          &none          &none
-                          &to 0           &trans                &kp LG(TAB)                          &mo 15  &trans        &trans
+&to 0   &none  &kp LG(W)  &kp LG(F)       &kp LG(LS(V))         &kp LG(LS(T))   	&none   &none   &none   &kp LG(HOME)  &kp LG(UP)    &kp LG(END)    &kp LG(PG_UP)  &none
+&trans  &none  &kp LALT   &kp LCTRL       &kp LSHIFT            &kp LG(W)        &none   &none   &none   &kp LG(LEFT)  &kp LG(DOWN)  &kp LG(RIGHT)  &kp LG(PG_DN)  &none
+&trans  &none  &none      &kp LG(PERIOD)  &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)            &none   &none         &none         &none         &none         &none
+                          &to 0           &trans                &kp LG(TAB)                      &mo 15  &trans        &trans
             >;
         };
 
